@@ -1,0 +1,5 @@
+#!name=微信传文件直连
+#!desc=微信传文件（c2c.cdn.weixin.qq.com）走 bypass-tun，绕过 Surge 的 TUN，传文件更快
+
+[General]
+bypass-tun = c2c.cdn.weixin.qq.com
