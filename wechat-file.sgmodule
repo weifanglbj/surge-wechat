@@ -2,4 +2,4 @@
 #!desc=微信、QQ、百度网盘、钉钉、iCloud 传文件走 bypass-tun，绕过 Surge 的 TUN，传文件更快
 
 [General]
-bypass-tun = c2c.cdn.weixin.qq.com, snsqpic.cdn.weixin.qq.com, mmbiz.qpic.cn, qq.com, baidupcs.com, dingtalk.com, icloud-content.com, servicewechat.com, wx.qlogo.cn
+bypass-tun = %APPEND% c2c.cdn.weixin.qq.com, snsqpic.cdn.weixin.qq.com, mmbiz.qpic.cn, qq.com, baidupcs.com, dingtalk.com, icloud-content.com, servicewechat.com, *.servicewechat.com, wx.qlogo.cn, *.qlogo.cn, *.weixin.qq.com
